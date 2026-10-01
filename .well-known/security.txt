@@ -1,4 +1,0 @@
-Contact: mailto:contact@sepzok.com
-Contact: https://github.com/Sepzok
-Preferred-Languages: zh, en
-Canonical: https://sepzok.github.io/.well-known/security.txt
