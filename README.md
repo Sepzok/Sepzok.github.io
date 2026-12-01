@@ -8,13 +8,11 @@ Demo index only. Open-source tools live in their own project Pages:
 - [/aa-calc/](https://sepzok.github.io/aa-calc/)
 - [/ear-training/](https://sepzok.github.io/ear-training/)
 
-## Institutional site source (`corp/`)
+## Institutional site (`sepzok.com` / `en.sepzok.com`)
 
-Company pages (about / contact / security / legal). **No waitlist.**
+Source is in the private **`pocket-cloud`** repo (`www/corp/`). Publish from there:
 
-Deployed to:
-
-- 中文：https://sepzok.com （CloudBase）
-- English：https://en.sepzok.com （Cloudflare Pages）
+- 中文：云仓 `npm run site:publish:corp`
+- English：运营仓 `bash scripts/publish-corp-cloudflare.sh`
 
 Do **not** put `en.sepzok.com` in a root `CNAME`.
